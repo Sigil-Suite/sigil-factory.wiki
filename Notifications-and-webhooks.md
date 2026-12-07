@@ -6,7 +6,7 @@ Optional. The factory can post a short message to Slack and Microsoft Teams when
 needs a person. Set a channel up on the Settings screen, under Notifications, **Where they
 are sent**, in one of two ways:
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-notifications-dark.png"><img alt="The Notifications section of Settings: what is sent, and where: Slack and Microsoft Teams" src="images/settings-notifications.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/settings-notifications-dark.png"><img alt="The Notifications section of Settings: what is sent, and where: Slack and Microsoft Teams" src="images/settings-notifications.png"></picture>
 
 - **An incoming webhook**: a Slack incoming webhook (`https://hooks.slack.com/...`) or a
   Teams Workflows webhook. The address is a secret, since anyone who has it can post, so it

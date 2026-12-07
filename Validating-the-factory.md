@@ -78,7 +78,7 @@ switch it on for you, as the command does. The report is kept with the run, unde
 and no file is written: download its JSON file from the run's page to keep it with your
 evidence. Its SHA-256 is the one the run recorded. One run goes at a time.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/validation-dark.png"><img alt="The Validation screen: running the reference suite, and its runs" src="images/validation.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/validation-dark.png"><img alt="The Validation screen: running the reference suite, and its runs" src="images/validation.png"></picture>
 
 ## Reading the report
 

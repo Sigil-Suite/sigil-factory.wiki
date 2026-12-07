@@ -2,7 +2,7 @@
 
 Sigil Factory is a software factory for Azure DevOps. A service watches work items for `factory:*` tags, runs a Claude agent for each stage of the work, writes the results back as comments, branches and pull requests, and has a dashboard for jobs, costs, transcripts and settings.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/jobs-dark.png"><img alt="The dashboard's Jobs screen: today's counts and spend, and each job with its work item, stage and status" src="images/jobs.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/jobs-dark.png"><img alt="The dashboard's Jobs screen: today's counts and spend, and each job with its work item, stage and status" src="images/jobs.png"></picture>
 
 New here? Start with [Installing](Installing), then [Setting up and troubleshooting](Setting-up-and-troubleshooting).
 

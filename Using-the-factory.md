@@ -133,7 +133,7 @@ nothing until someone turns it on.
 The settings listed in [settings.md](Settings) can be set for the whole factory, for one
 project, or for one repo, and so can the Slack and Teams channels notifications go to.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-repo-dark.png"><img alt="The Settings screen for one repo: whether the factory may work in it, what it sets for itself, and what is in force there" src="images/settings-repo.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/settings-repo-dark.png"><img alt="The Settings screen for one repo: whether the factory may work in it, what it sets for itself, and what is in force there" src="images/settings-repo.png"></picture>
 
 The most specific level that sets a value wins. A repo's value is used before its
 project's, and a project's before the factory's. A level that sets nothing inherits from
@@ -257,7 +257,7 @@ and repos, the poller that turns tagged work items into jobs, and the worker tha
 It starts only if all of these hold, and otherwise logs the reason and reports it under
 `factory` in `GET /healthz`:
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/jobs-dark.png"><img alt="The Jobs screen: each job the factory has started, with its work item, stage and status" src="images/jobs.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/jobs-dark.png"><img alt="The Jobs screen: each job the factory has started, with its work item, stage and status" src="images/jobs.png"></picture>
 
 - a master key is available, so the credential store is unlocked;
 - the organization URL is set;
@@ -371,7 +371,7 @@ request. Nobody has to add `factory:review`. Switching it on asks for your passw
 because every implement job is then followed by a second job. It can be set for one
 project or one repo.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-plans-dark.png"><img alt="The Plans and pull requests section of Settings: plan approval, child tasks, the reviewer, drafts, automatic review and automatic address" src="images/settings-plans.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/settings-plans-dark.png"><img alt="The Plans and pull requests section of Settings: plan approval, child tasks, the reviewer, drafts, automatic review and automatic address" src="images/settings-plans.png"></picture>
 
 - The review is an ordinary job in the queue. It waits while the queue is paused or a daily
   cap is reached, runs on the model chosen for the review stage, and is stopped by the
@@ -1446,7 +1446,7 @@ works too. Child tasks the plan proposes are still created under the work item. 
 Plan type to a project's process is a one-off step for an organization administrator:
 see the playbook [Plans as work items](Plans-as-work-items).
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/job-dark.png"><img alt="A plan job's page once it has succeeded: the transcript, and the plan posted to the work item" src="images/job.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/job-dark.png"><img alt="A plan job's page once it has succeeded: the transcript, and the plan posted to the work item" src="images/job.png"></picture>
 
 Where approval is needed (see the exception below), implement checks the plan before the
 agent runs, and refuses with a comment when:
@@ -1591,7 +1591,7 @@ The other rules do: the description must name a repo that is switched on, and th
 must not already have a job running. The job records who started it, and so does the audit
 log.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/work-item-dark.png"><img alt="A work item's page: a card for each stage with its latest job and a Run button, and the run history" src="images/work-item.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/work-item-dark.png"><img alt="A work item's page: a card for each stage with its latest job and a Run button, and the run history" src="images/work-item.png"></picture>
 
 ### Moving on from Slack
 
@@ -1618,7 +1618,7 @@ already, so they are asked for one work item at a time, like the stages that wri
 start (no repo named, repo switched off, already busy, not found) is listed with the
 reason and does not stop the rest. It asks for the password, like starting a single stage.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/work-items-several-dark.png"><img alt="Starting a stage on several work items at once, from the Work items screen: the project, the stage and the work item IDs" src="images/work-items-several.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/work-items-several-dark.png"><img alt="Starting a stage on several work items at once, from the Work items screen: the project, the stage and the work item IDs" src="images/work-items-several.png"></picture>
 
 ### Child tasks from a plan
 
@@ -1636,7 +1636,7 @@ Off by default. **Safety-critical** (Settings, under Plans and pull requests, or
 `npm run factory -- safety-critical on`) can be set for the whole factory, a project or a
 repo. Switching it off asks for your password. With it on:
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-safety-dark.png"><img alt="The Safety section of Settings: protected paths, what is flagged for a person, and the agent sandbox" src="images/settings-safety.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/settings-safety-dark.png"><img alt="The Safety section of Settings: protected paths, what is flagged for a person, and the agent sandbox" src="images/settings-safety.png"></picture>
 
 - **Plans.** The plan stage's instructions gain a section of the factory's own, not
   guidance: the plan must have a **Safety impact** section, numbered with the others, after
@@ -1677,7 +1677,7 @@ applies from the next job. A cheaper model suits the stages that only read, and 
 model for review than for implement gives a second opinion. The model a job ran on is
 stored with it and shown on the job's page and in Analytics.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-models-dark.png"><img alt="The Models section of Settings: the Claude model of each stage" src="images/settings-models.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/settings-models-dark.png"><img alt="The Models section of Settings: the Claude model of each stage" src="images/settings-models.png"></picture>
 
 Some model IDs are aliases: they can move to a new model without anyone choosing it. The
 factory takes a model ID as an exact version when:
@@ -1787,7 +1787,7 @@ writes its own tests, and the test stage reads the implementation, so both can b
 what they check: a holdout is the half of independent verification that no agent can fit
 itself to, or weaken. It is off unless a repo is given holdout commands.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-repo-commands-dark.png"><img alt="The Commands section of a repo's settings: setup and verification commands, the holdout suite, the environment and the warm-up" src="images/settings-repo-commands.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/settings-repo-commands-dark.png"><img alt="The Commands section of a repo's settings: setup and verification commands, the holdout suite, the environment and the warm-up" src="images/settings-repo-commands.png"></picture>
 
 **What it is.** A folder on the factory's machine, outside the repo, holds the suite, in
 whatever form the team's test runner reads. The factory keeps every agent out of it, in every
@@ -1868,7 +1868,7 @@ the factory's [Slack messages](#moving-on-from-slack): with anyone allowed, so m
 member of the Slack workspace who can see the channel. A guest, or someone of another
 organisation in a shared channel, may not, whatever the list says.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-access-dark.png"><img alt="The Access section of Settings: who may start jobs by tagging work items" src="images/settings-access.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/settings-access-dark.png"><img alt="The Access section of Settings: who may start jobs by tagging work items" src="images/settings-access.png"></picture>
 
 ### Starting the factory from other tools
 
@@ -1931,7 +1931,7 @@ again. The top bar shows "Queue paused" while it is held, and both actions are r
 the audit log. A [Feature run](#bugs-and-changes-during-a-run) starts no new story while the
 queue is paused, and carries on at the first poll after it is resumed.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/health-dark.png"><img alt="The Health screen, where the queue is paused and resumed" src="images/health.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/health-dark.png"><img alt="The Health screen, where the queue is paused and resumed" src="images/health.png"></picture>
 
 ### Limits
 
@@ -1950,7 +1950,7 @@ queue is paused, and carries on at the first poll after it is resumed.
   held by the daily limit waits, and the run with it, without stopping; see
   [A Feature run's progress and cost](#a-feature-runs-progress-and-cost).
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-spending-dark.png"><img alt="The Spending section of Settings: the most one job may cost, and the most all jobs may cost in a day" src="images/settings-spending.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/settings-spending-dark.png"><img alt="The Spending section of Settings: the most one job may cost, and the most all jobs may cost in a day" src="images/settings-spending.png"></picture>
 
 Costs are estimates at API rates. With a Claude subscription they measure usage, not a bill.
 
@@ -1961,7 +1961,7 @@ period is a number of days, set separately for each kind of record. Once a day, 
 minutes after the service starts, the factory removes what is older than its period. It
 does this whether or not the factory itself is running.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-retention-dark.png"><img alt="The Retention section of Settings: how long transcripts, job records, webhook deliveries and the audit log are kept" src="images/settings-retention.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/settings-retention-dark.png"><img alt="The Retention section of Settings: how long transcripts, job records, webhook deliveries and the audit log are kept" src="images/settings-retention.png"></picture>
 
 | Kind | What is removed | Shortest period |
 |---|---|---|
@@ -2066,7 +2066,7 @@ commands, what the factory posted as the result, cost and usage, the outcome, an
 whole transcript; and every audit entry about it. The format is written out field by
 field in [internals.md](https://github.com/Sigil-Suite/sigil-factory/blob/main/docs/internals.md#the-record-of-a-change).
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/work-items-dark.png"><img alt="The Work items screen, with Export beside each work item" src="images/work-items.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/work-items-dark.png"><img alt="The Work items screen, with Export beside each work item" src="images/work-items.png"></picture>
 
 - **On the dashboard**, the Job detail screen has **Export work item record** and, when the
   job has a pull request, **Export pull request record**; the Work items screen has
@@ -2111,7 +2111,7 @@ An organization that runs its own factory can make it look like theirs. An admin
 sets five things on the Branding card of Settings, under "Whole factory". Each is
 optional, and with none set everything is Sigil Factory exactly as it comes.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-branding-dark.png"><img alt="The Branding section of Settings: the deployment's name, its logos for the light and dark themes, the accent colour and a preview" src="images/settings-branding.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/settings-branding-dark.png"><img alt="The Branding section of Settings: the deployment's name, its logos for the light and dark themes, the accent colour and a preview" src="images/settings-branding.png"></picture>
 
 | | What it is | Where it shows |
 |---|---|---|

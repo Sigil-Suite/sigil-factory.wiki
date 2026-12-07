@@ -11,7 +11,7 @@ The top bar (the name, the screens, the factory's state, the theme and who is si
 stays in view however far a page scrolls. So do the picker of levels and the list of
 sections on the Settings screen, under it.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/jobs-dark.png"><img alt="The Jobs screen: today's counts and spend, the filters, and the jobs with their work items, stages and statuses" src="images/jobs.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/jobs-dark.png"><img alt="The Jobs screen: today's counts and spend, the filters, and the jobs with their work items, stages and statuses" src="images/jobs.png"></picture>
 
 | Screen | What it shows |
 |---|---|
@@ -26,11 +26,11 @@ sections on the Settings screen, under it.
 | Users | Under Settings, for administrators: add people, set their role, reset a password, remove them |
 | Credentials | Store, replace, test and delete the Azure DevOps token, the Azure DevOps service principal, the Claude subscription token, the Claude API key, and the Slack bot token and app-level token; expiry dates; which Azure DevOps credential the factory signs in with and which Claude credential jobs use |
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/job-dark.png"><img alt="A job's page: its status, work item and repo, the transcript, and the run's stage, model, turns and cost" src="images/job.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/job-dark.png"><img alt="A job's page: its status, work item and repo, the transcript, and the run's stage, model, turns and cost" src="images/job.png"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/work-items-dark.png"><img alt="The Work items screen as a list: each work item's latest stage and status, its jobs and their cost, and Export" src="images/work-items.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/work-items-dark.png"><img alt="The Work items screen as a list: each work item's latest stage and status, its jobs and their cost, and Export" src="images/work-items.png"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/analytics-dark.png"><img alt="The Analytics screen: jobs, success rate and estimated spend over the chosen period, by day, stage, model and project, with the quality figures" src="images/analytics.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/analytics-dark.png"><img alt="The Analytics screen: jobs, success rate and estimated spend over the chosen period, by day, stage, model and project, with the quality figures" src="images/analytics.png"></picture>
 
 A work item is named by its type and its number wherever the dashboard shows one: on the
 Jobs and Queue screens, a job's page, the Work items list and board, a work item's page and
@@ -166,7 +166,7 @@ heading, opens the Validation screen.
 screen in the top bar. Anyone signed in may read it, viewers too. An administrator can run the
 suite from it; everyone else sees **Show the plan** and **Cancel the run** held back, with why.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/validation-dark.png"><img alt="The Validation screen: running the reference suite, and its runs" src="images/validation.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/validation-dark.png"><img alt="The Validation screen: running the reference suite, and its runs" src="images/validation.png"></picture>
 
 - **Run the suite**, while no run from the dashboard is going. **Repo for the suite** offers
   the repos the factory has switched on, in projects switched on; a repo kept off, such as
@@ -305,7 +305,7 @@ retry". Each column is headed with how many cards it holds, and an empty one say
 items". Nine columns are wider than most screens: the board scrolls sideways in its own
 box, and the page does not.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/work-items-board-dark.png"><img alt="The Work items board: a column for each stage, with each work item a card in the column of its latest job" src="images/work-items-board.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/work-items-board-dark.png"><img alt="The Work items board: a column for each stage, with each work item a card in the column of its latest job" src="images/work-items-board.png"></picture>
 
 - **Order in a column.** What needs a person comes first: failed, then succeeded (its
   result is waiting to be read). Then running, queued and cancelled. Within each, the most
@@ -443,7 +443,7 @@ is none of the jobs at once, so both count it out.
 Jobs at once share the Claude subscription's or the API key's usage limits, so a higher
 number mostly reaches those limits sooner; its [info button](#explanations) says so.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-capacity-dark.png"><img alt="The Capacity section of Settings: jobs at once, and the most disk the warm caches may use" src="images/settings-capacity.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/settings-capacity-dark.png"><img alt="The Capacity section of Settings: jobs at once, and the most disk the warm caches may use" src="images/settings-capacity.png"></picture>
 
 **The recommendation.** Under the row: "Recommended for this machine: up to 14, based on
 starting assumptions", or "based on 37 recent jobs". Behind the row's info button, after its
@@ -572,7 +572,7 @@ order, and first records how many it is removing and the days they covered. Some
 access to the database file could still change or remove entries; the next section says
 what would show it.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/audit-dark.png"><img alt="The Audit screen: tamper evidence and its check, the search, and the entries, newest first" src="images/audit.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/audit-dark.png"><img alt="The Audit screen: tamper evidence and its check, the search, and the entries, newest first" src="images/audit.png"></picture>
 
 ### Tamper evidence
 
@@ -768,7 +768,7 @@ includes the ones before it:
 | Operator | Also start, cancel and retry jobs, start stages for work items, export the record of a change, pause the queue, refresh from Azure DevOps, refresh the list of Claude models and run credential tests |
 | Administrator | Also change settings, credentials, notifications and accounts, and start or call off a [drain before a stop](#draining-before-a-stop) |
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/users-dark.png"><img alt="The Users tab of Settings: each account with its role, Reset password, and the form to add a user" src="images/users.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/users-dark.png"><img alt="The Users tab of Settings: each account with its role, Reset password, and the form to add a user" src="images/users.png"></picture>
 
 The server enforces the role on every request, so the dashboard is never what stops
 someone. A route that nobody has classified needs an administrator. Refused requests are

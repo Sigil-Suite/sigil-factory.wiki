@@ -27,13 +27,13 @@ to restart) are in the playbook for yours: [Linux and WSL2](Linux-and-WSL2), [ma
    account yet it shows a setup screen. Enter the code, choose a username and a password of
    at least 12 characters.
 
-   <picture><source media="(prefers-color-scheme: dark)" srcset="images/first-run-setup-dark.png"><img alt="The setup screen, with the setup code, a username and a password filled in" src="images/first-run-setup.png"></picture>
+   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/first-run-setup-dark.png"><img alt="The setup screen, with the setup code, a username and a password filled in" src="images/first-run-setup.png"></picture>
 
 3. Scan the QR code it shows with your authenticator app. It is shown once. If you cannot
    scan it, open "Cannot scan it?" and type the key in by hand.
 4. Sign in with your username, your password and the six-digit code from the app.
 
-   <picture><source media="(prefers-color-scheme: dark)" srcset="images/sign-in-dark.png"><img alt="The sign-in screen: username, password and the six-digit code" src="images/sign-in.png"></picture>
+   <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/sign-in-dark.png"><img alt="The sign-in screen: username, password and the six-digit code" src="images/sign-in.png"></picture>
 
 The first account is an administrator. The setup code stops working as soon as an account
 exists, and is replaced after five wrong guesses (the new one is in the log).
@@ -57,9 +57,9 @@ screen where it is done, and nothing needs a restart.
    project the factory should watch in the picker on the left and switch it on, and the
    same for each repo it may work in.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/credentials-dark.png"><img alt="The Credentials screen: which credential the factory signs in to Azure DevOps with, which Claude credential jobs use, and a card for each credential with Test, Replace and Delete" src="images/credentials.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/credentials-dark.png"><img alt="The Credentials screen: which credential the factory signs in to Azure DevOps with, which Claude credential jobs use, and a card for each credential with Test, Replace and Delete" src="images/credentials.png"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-dark.png"><img alt="The Settings screen: the levels on the left (the whole factory, each project, each repo), the sections of the chosen level, and the chosen section" src="images/settings.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/settings-dark.png"><img alt="The Settings screen: the levels on the left (the whole factory, each project, each repo), the sections of the chosen level, and the chosen section" src="images/settings.png"></picture>
 
 Then, for each repo you switched on, in the repo's sections:
 
@@ -202,7 +202,7 @@ removes the account and adds it again, or you add it again with the admin comman
 **A tag does nothing.** The poller checks every 30 seconds. On Health, check that the
 poller's last pass is recent and without errors.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/health-dark.png"><img alt="The Health screen: the factory, its capacity, the Azure DevOps poller, projects and repos, webhooks, the credential store and today's spend, each with its state" src="images/health.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/health-dark.png"><img alt="The Health screen: the factory, its capacity, the Azure DevOps poller, projects and repos, webhooks, the credential store and today's spend, each with its state" src="images/health.png"></picture>
 
  Then check that the project is on, that
 the person who added the tag may start jobs, and that the work item is not already running
@@ -219,7 +219,7 @@ shows what the agent did. Common reasons: the agent reached its turn limit or co
 setup or verification command failed, or the Azure DevOps token cannot push to the repo.
 Select **Retry** to queue the same stage again.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/job-failed-dark.png"><img alt="A failed job's page: &quot;Why it failed&quot; above the transcript, with Retry beside the stage picker" src="images/job-failed.png"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.com/Sigil-Suite/sigil-factory/wiki/images/job-failed-dark.png"><img alt="A failed job's page: &quot;Why it failed&quot; above the transcript, with Retry beside the stage picker" src="images/job-failed.png"></picture>
 
 **Jobs stay queued.** The queue is paused (Health shows it), both worker slots are busy,
 the daily spending cap has been reached (it resets at midnight in the factory's time zone,
