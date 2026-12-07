@@ -1,0 +1,1 @@
+This wiki is made from the `docs` folder of [Sigil Factory](https://github.com/Sigil-Suite/sigil-factory) at 619feba, and is replaced at each release. To report a mistake in it, [open an issue](https://github.com/Sigil-Suite/sigil-factory/issues).
