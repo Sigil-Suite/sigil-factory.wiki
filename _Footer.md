@@ -1,1 +1,1 @@
-This wiki is made from the `docs` folder of [Sigil Factory](https://github.com/Sigil-Suite/sigil-factory) at 7f045c6, and is made again each time the repository is published. To report a mistake in it, [open an issue](https://github.com/Sigil-Suite/sigil-factory/issues).
+This wiki is made from the `docs` folder of [Sigil Factory](https://github.com/Sigil-Suite/sigil-factory) at 3bcf1df, and is made again each time the repository is published. To report a mistake in it, [open an issue](https://github.com/Sigil-Suite/sigil-factory/issues).
